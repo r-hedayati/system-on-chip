@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vivadoHLSLog:LogRoot xmlns:vivadoHLSLog="www.xilinx.com/vivadoHLSLog">
+  <errorLogs>
+    <logs>
+      <synLog/>
+      <simLog/>
+      <mgLog/>
+      <packageLog/>
+      <csimLog>
+        <logs message="@E [SIM-1] CSim file generation failed: compilation error(s).&#xD;&#xA;5&#xD;&#xA;    while executing&#xD;&#xA;&quot;csim_design -setup -use_gcc -quiet&quot;&#xD;&#xA;    (file &quot;D:/vivado-class/Lab10_Conv2d/Lab_10_Conv2d/solution1/csim.tcl&quot; line 8)" projectName="Lab_10_Conv2d" solutionName="solution1" date="2016-05-28T22:10:02.734+0430"/>
+        <logs message="@E [SIM-1] 'csim_design' failed: compilation error(s).&#xD;&#xA;4&#xD;&#xA;    while executing&#xD;&#xA;&quot;csim_design -quiet&quot;&#xD;&#xA;    (file &quot;D:/vivado-class/Lab10_Conv2d/Lab_10_Conv2d/solution1/csim.tcl&quot; line 8)" projectName="Lab_10_Conv2d" solutionName="solution1" date="2016-05-28T21:52:28.182+0430"/>
+        <logs message="@E [SIM-1] 'csim_design' failed: compilation error(s).&#xD;&#xA;4&#xD;&#xA;    while executing&#xD;&#xA;&quot;csim_design -quiet&quot;&#xD;&#xA;    (file &quot;D:/vivado-class/Lab10_Conv2d/Lab_10_Conv2d/solution1/csim.tcl&quot; line 8)" projectName="Lab_10_Conv2d" solutionName="solution1" date="2016-05-28T21:28:35.869+0430"/>
+      </csimLog>
+    </logs>
+  </errorLogs>
+  <warningLogs>
+    <logs>
+      <synLog>
+        <logs message="@W [SCHED-69] Unable to schedule 'load' operation ('kernel_load_2', Lab_10_Conv2d/core.cpp:54) on array 'kernel' due to limited memory ports." projectName="Lab_10_Conv2d" solutionName="solution1" date="2016-05-28T21:25:41.264+0430" type="Warning"/>
+        <logs message="@W [SCHED-68] Unable to enforce a carried dependency constraint (II = 1, distance = 1)&#xD;&#xA;   between 'store' operation (d:/Xilinx/Vivado_HLS/2014.4/common/technology/autopilot/hls/hls_video_mem.h:280->Lab_10_Conv2d/core.cpp:42) of variable 'lineBuff_val_2_load' on array 'lineBuff.val[1]' and 'load' operation ('lineBuff_val_1_load', d:/Xilinx/Vivado_HLS/2014.4/common/technology/autopilot/hls/hls_video_mem.h:280->Lab_10_Conv2d/core.cpp:42) on array 'lineBuff.val[1]'." projectName="Lab_10_Conv2d" solutionName="solution1" date="2016-05-28T21:25:41.081+0430" type="Warning"/>
+        <logs message="@W [ANALYSIS-52] Setting false intra dependency for variable 'lineBuff_val_2' (Lab_10_Conv2d/core.cpp:15)." projectName="Lab_10_Conv2d" solutionName="solution1" date="2016-05-28T21:25:39.557+0430" type="Warning"/>
+        <logs message="@W [ANALYSIS-52] Setting false intra dependency for variable 'lineBuff_val_1' (Lab_10_Conv2d/core.cpp:15)." projectName="Lab_10_Conv2d" solutionName="solution1" date="2016-05-28T21:25:38.525+0430" type="Warning"/>
+        <logs message="@W [ANALYSIS-52] Setting false intra dependency for variable 'lineBuff_val_0' (Lab_10_Conv2d/core.cpp:15)." projectName="Lab_10_Conv2d" solutionName="solution1" date="2016-05-28T21:25:38.429+0430" type="Warning"/>
+        <logs message="@W [ANALYSIS-52] Setting false inter dependency for variable 'lineBuff_val_2' (Lab_10_Conv2d/core.cpp:15)." projectName="Lab_10_Conv2d" solutionName="solution1" date="2016-05-28T21:25:38.357+0430" type="Warning"/>
+        <logs message="@W [ANALYSIS-52] Setting false inter dependency for variable 'lineBuff_val_1' (Lab_10_Conv2d/core.cpp:15)." projectName="Lab_10_Conv2d" solutionName="solution1" date="2016-05-28T21:25:38.238+0430" type="Warning"/>
+        <logs message="@W [ANALYSIS-52] Setting false inter dependency for variable 'lineBuff_val_0' (Lab_10_Conv2d/core.cpp:15)." projectName="Lab_10_Conv2d" solutionName="solution1" date="2016-05-28T21:25:38.127+0430" type="Warning"/>
+      </synLog>
+      <simLog/>
+      <mgLog/>
+      <packageLog/>
+      <csimLog/>
+    </logs>
+  </warningLogs>
+</vivadoHLSLog:LogRoot>

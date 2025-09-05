@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vivadoHLSLog:LogRoot xmlns:vivadoHLSLog="www.xilinx.com/vivadoHLSLog">
+  <errorLogs>
+    <logs>
+      <synLog/>
+      <simLog/>
+      <mgLog/>
+      <packageLog/>
+      <csimLog/>
+    </logs>
+  </errorLogs>
+  <warningLogs>
+    <logs>
+      <synLog>
+        <logs message="@W [XFORM-124] Array '_scale.channels.ch3' (yuv_filter.c:18) may have improper streaming access(es), possible reasons: (1) some entries are accessed more than once; (2) some entries are not used; (3) the entries are not accessed in sequential order." projectName="yuv_filter.prj" solutionName="dataflow" date="2016-04-24T12:07:31.381+0430" type="Warning"/>
+        <logs message="@W [XFORM-124] Array '_scale.channels.ch2' (yuv_filter.c:18) may have improper streaming access(es), possible reasons: (1) some entries are accessed more than once; (2) some entries are not used; (3) the entries are not accessed in sequential order." projectName="yuv_filter.prj" solutionName="dataflow" date="2016-04-24T12:07:31.030+0430" type="Warning"/>
+        <logs message="@W [XFORM-124] Array '_scale.channels.ch1' (yuv_filter.c:18) may have improper streaming access(es), possible reasons: (1) some entries are accessed more than once; (2) some entries are not used; (3) the entries are not accessed in sequential order." projectName="yuv_filter.prj" solutionName="dataflow" date="2016-04-24T12:07:30.976+0430" type="Warning"/>
+        <logs message="@W [XFORM-124] Array '_yuv.channels.ch3' (yuv_filter.c:17) may have improper streaming access(es), possible reasons: (1) some entries are accessed more than once; (2) some entries are not used; (3) the entries are not accessed in sequential order." projectName="yuv_filter.prj" solutionName="dataflow" date="2016-04-24T12:07:30.941+0430" type="Warning"/>
+        <logs message="@W [XFORM-124] Array '_yuv.channels.ch2' (yuv_filter.c:17) may have improper streaming access(es), possible reasons: (1) some entries are accessed more than once; (2) some entries are not used; (3) the entries are not accessed in sequential order." projectName="yuv_filter.prj" solutionName="dataflow" date="2016-04-24T12:07:30.906+0430" type="Warning"/>
+        <logs message="@W [XFORM-124] Array '_yuv.channels.ch1' (yuv_filter.c:17) may have improper streaming access(es), possible reasons: (1) some entries are accessed more than once; (2) some entries are not used; (3) the entries are not accessed in sequential order." projectName="yuv_filter.prj" solutionName="dataflow" date="2016-04-24T12:07:30.841+0430" type="Warning"/>
+      </synLog>
+      <simLog/>
+      <mgLog/>
+      <packageLog/>
+      <csimLog/>
+    </logs>
+  </warningLogs>
+</vivadoHLSLog:LogRoot>

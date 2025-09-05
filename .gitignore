@@ -1,0 +1,36 @@
+# Ignore Vivado and HLS build artifacts
+**/.Xil/
+**/*.jou
+**/*.log
+**/*.backup.jou
+**/*.backup.log
+**/*.cache/
+**/*.runs/
+**/*.sdk/
+**/*.srcs/
+**/*.hw/
+**/*.ipdefs/
+**/*.ip_repo/
+**/*.ip_user_files/
+**/*.ip/
+**/*.ip_user_files/
+**/*.ipdefs/
+**/*.ip_user_files/
+**/planAhead_run_*/
+**/config_settings/
+**/archive_project_summary.txt
+
+# Ignore object and binary files
+*.o
+*.exe
+*.dat
+
+# Ignore MATLAB generated files
+*.asv
+*.fig
+
+# Ignore test and temporary files
+*.tmp
+*.bak
+
+# Ignore system
